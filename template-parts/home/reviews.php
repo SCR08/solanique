@@ -15,7 +15,13 @@ $reviews = sg_get_home_reviews();
 				</a>
 			</div>
 		</div>
+        <div class="sg-home-reviews__google" role="region" aria-label="<?php echo esc_attr( 'es' === sg_current_lang() ? 'Reseñas de Google' : 'Google reviews' ); ?>" style="min-width:0;margin-block:2rem;">
+            <h3 style="margin:0 0 1.25rem;"><?php echo esc_html( 'es' === sg_current_lang() ? 'Reseñas de Google' : 'Google reviews' ); ?></h3>
+            <iframe class="lc_reviews_widget" src="https://reputationhub.site/reputation/widgets/review_widget/i8MELwCmKbgtm29mhjkU?widgetId=6b0ca0aedbe7478aa277c41c" title="<?php echo esc_attr( 'es' === sg_current_lang() ? 'Reseñas de Solanique Group en Google' : 'Solanique Group Google reviews' ); ?>" loading="lazy" height="350" frameborder="0" scrolling="no" style="display:block;min-width:100%;width:100%;border:0;border-radius:16px;clip-path:inset(0 round 16px);background:#0b0d10;"></iframe>
+            <script src="https://reputationhub.site/reputation/assets/review-widget.js" defer></script>
+        </div>
 		<?php if ( $reviews ) : ?>
+			<h3 style="margin:2.5rem 0 1.5rem;"><?php echo esc_html( 'es' === sg_current_lang() ? 'Testimonios de clientes' : 'Client testimonials' ); ?></h3>
 			<ul class="sg-home-reviews__list" role="list">
 				<?php foreach ( $reviews as $review ) : ?>
 					<li class="sg-home-reviews__item">

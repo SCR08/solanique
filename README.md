@@ -1,5 +1,180 @@
 # Solanique
 
+## December 4, 2026 - Website/GHL Closeout Audit
+
+The live homepage now shows both genuine Google reviews (Karla Salas and Admin
+JD Eyewear, 5.00/two reviews), with the original four manual testimonials intact.
+Native Chrome keyboard operation passed: Tab from the Google reviews heading
+focuses More, Enter expands the full Karla review, and Enter on Less collapses
+it. This supersedes the November 29 keyboard and subsequent-sync QA holds.
+
+Google Business Profile social links were submitted and then observed accepted.
+WhatsApp `https://wa.me/16474666314` was saved as primary chat with pending Google
+review; existing SMS remained as an additional option. The user asked to hold
+service-area changes until Sandra supplies precise coverage. Her street address
+remains hidden. No personal photos or guessed city list were published.
+
+Read-only public DNS checks returned apex SPF `v=spf1
+include:spf.protection.outlook.com -all` and DMARC `v=DMARC1; p=none`. GHL's
+provider-specific DKIM/alignment and actual message headers still need checking;
+these DNS results alone neither establish GHL readiness nor prove its mail fails.
+No DNS records or email-provider settings were edited.
+
+GHL's student workflow route `b72f8653-9af5-48a3-b62d-99fb2e9302af` remained on
+Loading fresh data in Sandra's Chrome profile, including after a normal reload.
+No authenticated workflow configuration was available to verify/edit. User was
+asked to open GHL manually and separately approve one student submission and
+isolated acknowledgment test. No new tests, messages, enrollments, purchases,
+campaign activation or workflow publication occurred. See FINALIZATION for the
+remaining current holds; older completion lists are historical, not new tasks.
+
+## November 29, 2026 - Live Google Review Feed Connected
+
+The user completed Google's security/authorization step in Sandra's Chrome
+profile. GHL now shows `solaniquegroup@gmail.com` connected. The Solanique Group
+Business Profile (`10852232823507866876`) was selected for synchronization.
+The actual Admin JD Eyewear review, dated November 27, appeared in GHL and the
+public homepage widget with a 5.00 rating and one review. This supersedes older
+notes stating Google is disconnected or that no automatic feed exists.
+
+Reused the existing widget, saved as `Solanique Google Reviews`, with explicit
+widget ID `6b0ca0aedbe7478aa277c41c`. It uses a dark preset/custom treatment and
+Arial, six maximum reviews, Any Rating, reviewer/date display, no AI summary,
+and no duplicate write-review button or Powered By label. The existing theme's
+Google review invitation is unchanged. Public WordPress file
+`template-parts/home/reviews.php` was edited using the authenticated Theme File
+Editor with successful-save confirmation, then only the front-page cache was
+purged. Local source now matches that edit to prevent a later export reverting it.
+
+The lazy iframe/deferred official reputationhub.site script sits above the four
+previous approved excerpts. New Google reviews are platform-synchronized, not
+instantly fetched by WordPress; no refresh-time guarantee was established.
+The four staff-managed testimonials remain separately labeled, including the
+another-brokerage context for Guillermo. Their records are not Google-synced.
+No review requests, replies, AI responders, campaigns or paid features were
+activated. No new plugin, OAuth permission grant by the assistant, commit, push
+or theme export was performed.
+
+Verified the actual review on the logged-out normal homepage after cache purge,
+one widget script, four preserved testimonials and no captured browser errors.
+Measured page overflow checks passed at 320/375/390/430/768/1440px. Visual checks
+covered desktop and 320/390px; click expansion resized the iframe to fit the full
+review on mobile. The GHL More control exposes tabindex=0 and role=link, but the
+automated Enter check did not complete; do not claim keyboard activation passed.
+Spanish conditional labels are included; a separate Spanish live-page check has
+not been completed. The original template backup is WordPress-root
+`output/solanique-google-reviews-2026-11-29/reviews.before.php`.
+
+Technical checks: `npm run build` passed with the same existing CSS/JS output
+hashes; Local's PHP 8.3.30 binary reports no syntax errors for the changed
+template; `git diff --check` passed. Distribution assets were generated only by
+the build, not manually edited.
+
+## November 26, 2026 - Approved Seasonal Copy Saved in GHL
+
+The user supplied Sandra's corrected `SMS messages.pdf` (six pages) and
+`Solanique_Group_28_Greeting_Emails_Combined.pdf` (28 pages), approved using
+their text/artwork and retaining the previously approved dark email direction.
+All 14 occasions are present in English and Spanish. This supersedes older
+seasonal-copy review holds, not the separate audience/channel/test/launch gates.
+
+Updated and reopened all 26 existing email templates and created only the two
+missing Christmas templates: ES `6b07cecb42d7f077d063db24`, EN
+`6b07cef02c0b56ab3364ccdc`. All 28 now use the complete supplied paragraphs,
+matching JPEG illustrations, official proportional logo, graphite/silver design,
+Georgia/Arial typography and current contact signature. The user separately
+confirmed keeping the latest website closing line in both languages, including
+Spanish “perfeccionado—Convierte”, rather than the older PDF footer. Existing
+approved subjects were retained; PDF headings are visible headings/preheaders.
+
+GHL Media Storage completed one upload of 14 source JPEGs plus the official logo
+(15 files, 851.53 KB); email HTML uses actual HTTPS hosted-image URLs. Updated
+26 existing SMS snippets and added only two Christmas snippets. A full reload
+and both list pages verified all 28 saved SMS bodies against supplied copy.
+The exact SMS copy estimates 2–5 segments, before any provider-added opt-out
+text; no shortening, transliteration or smart-encoding change was applied.
+
+Verified 56 native GHL email previews: each saved email at measured 670px
+desktop and 390px mobile iframe widths. Approved text, language, one h1, both
+loaded images and no horizontal overflow passed. The complete dark email PDF
+(28 pages), SMS PDF (14 pages), original PDF pages and artwork were rendered and
+visually checked. Static HTML, PDF extraction and reopened GHL HTML copies
+were also checked. This is not inbox delivery or Outlook/Gmail validation.
+
+The saved HTML language attributes are correct; GHL's own preview iframe
+wrapper exposes an empty language attribute. That platform wrapper was not
+modified. Actual delivered-message rendering still requires an approved test.
+
+Artifacts, source mapping, before/after HTML, template IDs and measured evidence:
+WordPress-root `output/solanique-seasonal-approved-2026-11-26/`. Originals and
+earlier review collections remain unchanged. The narrow Arial design-detector
+exception preserves the approved email-compatible typography for this package.
+
+No tests, review emails, campaigns, SMS or WhatsApp messages were sent. No
+workflow was published or enrolled, and no acknowledgments, forms, contacts,
+DNS, billing or sending-number settings were edited. Before a separately
+authorized launch, verify sender/replies, actual unsubscribe/postal footer,
+SMS Compliance opt-out handling, eligible audience/language/channel/occasion
+permissions, suppression and scheduling; obtain fresh scoped test authorization.
+The supplied SMS body omits opt-out wording, so this remains an activation hold,
+not permission to disable GHL safeguards. Website runtime is unchanged; this
+pass required no theme build, export or deployment, and none was performed.
+
+## November 20, 2026 - Contact Import Completed and Email Risk Reviewed
+
+This entry supersedes the earlier preparation-only contact status. After the user
+authorized import and explicitly confirmed all three native GHL declaration
+conditions, the one Contacts-only import processed 830 CSV rows. GHL reports
+805 contacts created, 16 duplicate-email rows and two duplicate-phone rows
+skipped, and seven phone-only rows rejected because GHL could not read the number.
+No existing contacts were deliberately overwritten and no rejected row was retried.
+The seven source numbers need client correction; their private review CSV is
+stored alongside the original contact files, outside the webroot and Git, with
+owner-only access. The original 394 held source rows remain excluded.
+
+All five columns were mapped. The user separately approved creating the
+single-line Contact field `contact.middle_name` in General Info. Of 107 source
+rows containing a middle name, 104 succeeded and three were among the rejected
+rows; a created contact's saved Middle Name was verified in the native UI.
+The source values for rejected rows remain preserved in the private source CSV.
+
+Workflow enrollment, tags and Smart List creation were left off. All four
+published inquiry workflows still showed zero total/active enrollments after
+import, and Email Services showed zero emails sent today. No campaign, SMS,
+WhatsApp, paid verification, ownership, DND or language setting was changed.
+The import declaration does not populate recurring-message eligibility fields
+or replace the separate language/channel/audience launch decisions.
+
+GHL's automatic risk notice to Sandra is an import-analysis notification, not
+a lead campaign. The Risk Assessment tab lists 397 email addresses and displays
+84% deliverable, 9% undeliverable and 5% unknown. The forwarded email separately
+labels 10% as high risk. These are different labels; the displayed percentages
+do not reconcile to 100, so no exact per-category counts or missing category are
+inferred. Review/recheck and exclude risky/unknown addresses before any approved
+campaign; the aggregate report does not establish individual eligibility.
+[GHL risk-assessment documentation](https://help.gohighlevel.com/support/solutions/articles/155000000577-how-to-use-the-email-risk-assessment-tool-for-lc-email).
+
+The Business Profile checkbox "Verify Email Address when first email is sent to
+a new contact" was verified OFF and left unchanged. Email Services displays the
+shared `mg.msgsndr.org` sending domain; branded-domain readiness needs separate
+review before campaign launch. No DNS, SMTP, billing or verification changes were
+made. Native email verification is a paid service and does not guarantee inbox
+placement; any use requires separate approval.
+[GHL verification documentation](https://help.gohighlevel.com/support/solutions/articles/48001235221-how-to-enable-and-rebill-lc-email-verification).
+
+Local-only seasonal review was also expanded on November 19 to 29 PDF pages,
+covering every one of the 14 occasions in both languages, with 28 email and 28
+SMS drafts. Four existing visual themes were preserved and ten original
+decorative treatments added. Wording is unchanged. This complete replacement
+collection has NOT been sent to Sandra or saved over GHL templates; the earlier
+November 19 email carried the original 19-page PDF. No inbox-rendering claim is
+made for the new collection. Its evidence is outside the theme under
+`output/solanique-seasonal-review-complete-2026-11-19/` at WordPress root.
+
+Import completion evidence and non-private reconciliation totals are in
+WordPress-root `output/solanique-client-audit-2026-11-18/`. This is GHL data and
+documentation work, not a theme runtime change, deployment or new export.
+
 ## November 19, 2026 - Student Form and Review Email Completed
 
 Spanish student form `hxcGEXtxmFPRogVvXU72` was saved in the existing GHL account,

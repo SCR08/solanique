@@ -1,5 +1,130 @@
 # Solanique Finalization Checklist
 
+## December 4: Closeout Audit - Review Checks Passed; GHL Access Blocked
+
+- [x] Verify the live homepage now automatically displays Karla Salas and Admin
+  JD Eyewear, with two reviews and 5.00 rating, alongside four manual excerpts.
+- [x] Native Chrome keyboard test: click the Google reviews heading, Tab to More,
+  Enter expands Karla's complete review and changes the control to Less; Enter
+  collapses it. This resolves the earlier November 29 keyboard/sync holds.
+- [x] Submit four approved Google Business Profile social links; subsequent
+  owner UI showed accepted Instagram/Facebook/TikTok/LinkedIn values.
+- [x] Submit the user-confirmed active WhatsApp URL as primary Google chat.
+  Last observed state was pending Google review, with the existing SMS option
+  retained. This is not a GHL WhatsApp connection or campaign activation.
+- [x] Preserve hidden street address and existing Canada service area while the
+  user requests accurate coverage from Sandra. No guessed cities published.
+- [x] Read public DNS without edits: apex SPF includes Microsoft 365 only;
+  DMARC is `v=DMARC1; p=none`. This does not establish GHL DKIM alignment,
+  sending-domain readiness or actual delivered-message authentication.
+- [ ] GHL student workflow audit/configuration: Sandra's native Chrome tab at
+  workflow b72f8653-9af5-48a3-b62d-99fb2e9302af remains on Loading fresh data,
+  including after a normal reload. No workflow changes or status claims made.
+- [ ] Obtain fresh student-only submission/email-test authorization; no tests,
+  SMS, WhatsApp messages, enrollments or workflow publications in this pass.
+- [ ] Verify GHL sending-domain/DKIM/reply settings, seasonal eligibility and
+  suppression, SMS sender/opt-out configuration, Meta/WhatsApp CRM connections.
+  Existing public social links and the WhatsApp app do not prove CRM integration.
+- [ ] Obtain corrected client phone records and any final legal/client sign-off.
+
+The later user request to continue remaining website/GHL tasks does not lift
+the separate service-area hold, authorize paid activation, or blanket message
+sending. No DNS, phone provisioning, contact consent or campaign settings changed.
+
+## November 29: Google Reviews Connected and Homepage Feed Published
+
+- [x] Verify Sandra's `solaniquegroup@gmail.com` Google connection in GHL after
+  the user completed authentication. Select the actual Solanique Business Profile.
+- [x] Confirm Admin JD Eyewear's November 27 review synchronized into the widget.
+- [x] Reuse/save existing widget `6b0ca0aedbe7478aa277c41c` with dark styling,
+  Any Rating, maximum six reviews, reviewer/date and no generated AI summary.
+- [x] Publish the official lazy iframe/deferred script in the live homepage PHP,
+  retain all four approved testimonials and the existing Google review button.
+- [x] Confirm WordPress successful save and purge the front-page cache only.
+- [x] Verify actual review on the normal logged-out homepage and responsive page
+  bounds at 320/375/390/430/768/1440px. Script appears once; no browser errors
+  captured. Click expansion automatically resizes the iframe on mobile.
+- [x] Keep one original-template backup outside the theme and synchronize local
+  source with the production edit. No commit, push or export in this pass.
+- [x] Pass `npm run build`, PHP 8.3.30 changed-template lint and
+  `git diff --check`; no manual distribution-asset edits.
+- [x] December 4 native keyboard check passed for More/Less; see newer entry.
+- [x] December 4 confirms Karla's genuine new review propagated automatically;
+  a specific synchronization interval is still not guaranteed.
+
+This supersedes historical Google-owner connection/no-feed holds below. Source
+testimonials remain independent approved excerpts, not automatically synchronized
+Google records. No messages, review campaigns, paid services or AI responses were
+activated. No new OAuth consent was granted by the assistant.
+
+## November 26: Approved Seasonal Emails and SMS Saved; No Sending
+
+- [x] Read/extract and visually inspect Sandra's 28-page email and six-page SMS
+  PDFs. Implement all 14 occasions in English/Spanish without shortening copy.
+- [x] Preserve approved dark graphite/silver/Georgia/Arial design and reuse the
+  14 supplied JPEG illustrations byte-for-byte plus the official logo.
+- [x] Record user approval to retain the latest website footer, including
+  “perfeccionado—Convierte”, rather than the older PDF closing line.
+- [x] Update/reopen 26 existing GHL email drafts; add only two missing Christmas
+  drafts. Verify saved copy and actual HTTPS media references across all 28.
+- [x] Complete one native GHL media upload: 15 assets / 851.53 KB.
+- [x] Update 26 existing SMS snippets; add two Christmas snippets. Reload both
+  list pages and verify all 28 saved bodies exactly match supplied copy.
+- [x] Check all 28 saved emails at measured GHL desktop/mobile preview widths
+  670/390px: all 56 cases preserve text/language, load both images, retain one
+  h1 and show no horizontal overflow. Inbox tests were not performed.
+- [x] Produce/render the complete 28-page dark email and 14-page SMS PDFs;
+  retain source mapping and before/after GHL HTML in the dated output folder.
+- [x] Distinguish correct saved-HTML language attributes from GHL's own preview
+  iframe wrapper, which has an empty lang attribute; no platform wrapper change.
+- [ ] Obtain fresh authorization for specific test recipients/counts/messages.
+- [ ] Verify sender-domain/reply readiness and actual unsubscribe/postal footer.
+- [ ] Verify SMS Compliance opt-out text and sender capability before activation.
+  New source SMS lacks opt-out instructions; body approval is not a safeguard waiver.
+- [ ] Confirm recurring audience/channel/language/occasion eligibility and
+  scheduling/suppression implementation, then separately approve activation.
+
+Current copy/artwork approval supersedes earlier seasonal draft-review holds.
+It does not authorize sends or infer consent from imported contacts. No messages,
+test sends, enrollments, workflow publication, WhatsApp, DNS, billing, forms,
+acknowledgments or theme runtime changes occurred in this pass. Exact SMS drafts
+estimate 2–5 segments before provider-added text. Evidence is at WordPress-root
+`output/solanique-seasonal-approved-2026-11-26/`. No commit/export/deploy was done.
+
+## November 20: Contact Import Completed; Email Campaign Readiness Still Pending
+
+- [x] Obtain explicit user confirmation of all three native GHL import conditions
+  for the 830 prepared records. Preserve the earlier 394 held source rows outside GHL.
+- [x] Create the separately approved Contact `Middle Name` single-line field in
+  General Info and map all five CSV columns. Verify a saved middle name in the UI.
+- [x] Complete one Create-contacts import: 830 rows processed, 805 contacts
+  created, 16 duplicate-email and two duplicate-phone rows skipped, seven
+  phone-only rows rejected. Do not retry unchanged numbers or force duplicates.
+- [x] Retain the seven rejected phone records privately beside the client source
+  files with owner-only access. No contact CSV is in the webroot, theme or Git.
+- [x] Verify workflow/tag enrollment options OFF, inquiry-workflow enrollment
+  counters zero, and Email Services' sent-today counter zero after import.
+- [x] Review the automatic risk report: 397 emails; dashboard displays 84%
+  deliverable, 9% undeliverable and 5% unknown. The forwarded notification uses
+  10% high-risk wording. Do not equate categories or invent unexplained counts.
+- [x] Verify first-send Email Verification is OFF and leave it unchanged.
+  Shared sending domain `mg.msgsndr.org` observed; no DNS/billing/SMTP changes.
+- [ ] Client supplies corrected numbers for seven phone-only rows.
+- [ ] Review risky/unknown emails, approve any paid verification use, and
+  verify branded sender readiness before any separately approved campaign.
+- [ ] Sandra reviews the complete 29-page seasonal collection. It is prepared
+  locally, not sent or saved to GHL; the earlier email contained the 19-page version.
+- [ ] Recurring-message audience, known language/channel eligibility and launch
+  approvals remain separate. No seasonal, SMS or WhatsApp campaigns activated.
+
+The 805 created contacts include 104 successful source rows with Middle Name.
+Three other middle-name rows were rejected and remain preserved in private source
+files. GHL marked the job Complete at 08:22 America/Bogota on November 20.
+Import evidence and aggregate reconciliation are outside the theme under
+`output/solanique-client-audit-2026-11-18/`. Earlier dated preparation-only notes
+below are historical snapshots, not the current import status. No new theme
+deployment, ZIP or runtime rebuild was required for this GHL/documentation pass.
+
 ## November 19: GHL Student Form and Seasonal Review Handoff
 
 - [x] Save all supplied student audit questions/options, two optional referral
