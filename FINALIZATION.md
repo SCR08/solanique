@@ -1,5 +1,37 @@
 # Solanique Finalization Checklist
 
+## Approved Terms Publication and Student Retest - Latest Status
+
+- [x] Receive explicit user approval to publish Terms and proceed with the
+  previously requested corrected student-form test.
+- [x] Publish WordPress page 83. WordPress confirmed Page published and is now
+  live. Logged-out English and Spanish routes render all ten sections without
+  draft/sample markers; homepage footer now links Terms & Conditions.
+- [x] Repeat published Terms DOM width checks at 320, 390, 768 and 1440px in
+  both languages: eight cases, no horizontal overflow, ten sections each.
+- [x] Verify student trigger uses Correo electrónico plus submission consent;
+  pre-send eligibility retains Spanish preference, email/DND checks and the
+  reciprocal Concierge membership guard. Publish only this student workflow.
+- [x] Submit exactly one additional authorized Spanish student form using the
+  existing approved test contact, inquiry consent and Email preference. Leave
+  optional student personal fields empty. Spanish confirmation appeared.
+- [x] Inspect the form-triggered execution: Added To Workflow, Eligible for
+  email Executed, Estudiantes ES email Executed, 24-hour cooldown Waiting.
+  Email event details show Success / Email queued successfully. The new email
+  also appears in the approved test contact's conversation history.
+- [x] Confirm student Publish switch remains true after execution. No separate
+  action-test email, second retest, campaign, SMS or WhatsApp send occurred.
+- [ ] Verify inbox delivery, department alert receipt and reply handling; a
+  queued email and conversation entry are not proof of recipient inbox receipt.
+- [ ] Spanish Terms text currently retains html lang en-US. Record this
+  accessibility metadata issue separately; no language-attribute fix claimed.
+
+This supersedes the Draft/publication and corrected-retest gates below. No theme
+runtime source changed in this publication pass, so no new build was necessary.
+The published website terms are not lawyer-certified. Provider timestamps and
+WordPress modified-date display follow their existing clocks; timezone settings
+were not changed.
+
 ## Installed Release and Public Checks - Latest Status
 
 - [x] Commit and push `1a3a397` to `origin/main`; export the tracked production

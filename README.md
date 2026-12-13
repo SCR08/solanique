@@ -1,5 +1,23 @@
 # Solanique
 
+## Terms Published and Student Inquiry Email Launched
+
+Following explicit user approval, WordPress page 83 is now public at
+`https://solaniquegroup.com/terms-conditions/`, with Spanish at `?lang=es`.
+The homepage footer exposes the legal link. Eight published English/Spanish
+DOM width checks (320, 390, 768, 1440px) found ten sections and no overflow.
+Spanish body text is correct but its html language marker remains en-US;
+this accessibility metadata issue is pending, not certified as fixed.
+
+The corrected Spanish student workflow is Published. Exactly one additional
+approved form test entered its eligible branch, executed the email and reached
+the 24-hour wait. GHL event details report Success / Email queued successfully;
+the message is present in the test contact conversation. Inbox delivery, alert
+receipt and replies remain unverified. No extra action-test email, seasonal
+campaign, SMS or WhatsApp send was performed. These current results supersede
+the earlier Draft/pending statements below. This pass changed live WordPress
+and GHL configuration, not theme runtime code; no rebuild/export was needed.
+
 ## Current Production Release
 
 Theme code `1a3a397` was committed, pushed and installed through WordPress's
