@@ -1,5 +1,32 @@
 # Solanique Finalization Checklist
 
+## Installed Release and Public Checks - Latest Status
+
+- [x] Commit and push `1a3a397` to `origin/main`; export the tracked production
+  theme without internal notes, dependencies, contact files or review assets.
+- [x] Upload that export through production WordPress and replace the installed
+  Solanique theme. WordPress confirmed Theme updated successfully.
+- [x] Create production WordPress page 83, Terms & Conditions, as Draft with
+  the matching template and slug `terms-conditions`. Its authenticated preview
+  is `https://solaniquegroup.com/?page_id=83`; publication approval is pending.
+- [x] Check the Terms preview in English and Spanish at 320, 390, 768 and
+  1440px: eight DOM layout cases, one h1, ten sections/index, no overflow or
+  draft/sample wording. This is not inbox, Lighthouse or complete visual QA.
+- [x] Check logged-out production Capital, Estates, Concierge, Club, Mandate,
+  Inquiry, both student routes and Privacy at 390 and 1440px: eighteen DOM
+  checks with one h1, no horizontal overflow, no broken already-loaded images,
+  no video elements and no Suggested text/Lorem ipsum. Unloaded lazy images
+  and full-page interactive behavior were not certified by those checks.
+- [x] Inspect public homepage navigation: Home retained, Videos absent, Privacy
+  linked and Draft Terms absent. No video element or horizontal overflow found.
+- [ ] Obtain the separate corrected student-form retest and Terms-publication
+  approvals. Student workflow remains Draft; no additional send was performed.
+
+Export: WordPress-root `output/solanique-finalization-2026-12-12/solanique-production-current.zip`.
+An older export remains; single-backup cleanup is not yet complete. No new
+Lighthouse run, DNS change, paid provisioning, seasonal campaign or WhatsApp
+integration was performed. This entry supersedes older local-only release notes.
+
 ## Student Test Finding and Terms Readiness - Latest Status
 
 - [x] Obtain scoped user approval for one student-only email test, one form test,

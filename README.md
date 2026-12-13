@@ -1,5 +1,23 @@
 # Solanique
 
+## Current Production Release
+
+Theme code `1a3a397` was committed, pushed and installed through WordPress's
+theme replacement flow, which confirmed success. The export is outside the
+theme at `output/solanique-finalization-2026-12-12/solanique-production-current.zip`.
+Nine public pages passed desktop/mobile DOM smoke checks (390 and 1440px):
+one h1, no horizontal overflow, no broken already-loaded images, no video
+elements and no WordPress starter-copy markers. This does not certify every
+lazy image, interaction or Lighthouse performance. See FINALIZATION.md.
+
+Terms page 83 is a saved WordPress Draft with the bilingual theme template,
+not public legal approval. Its authenticated review URL is
+`https://solaniquegroup.com/?page_id=83`. English/Spanish preview layout checks
+passed at 320, 390, 768 and 1440px. Publication awaits explicit approval.
+Student email routing is corrected but remains Draft pending the separately
+requested retest. No additional test, seasonal send or WhatsApp activation
+was performed. Older snapshots below must not override this current status.
+
 ## Student Routing Correction and Terms Preparation
 
 The user approved one student-only email action test, one Spanish form
