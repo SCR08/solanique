@@ -1082,7 +1082,7 @@ function solanique_get_illumination_toggle( string $context = 'header' ): string
 }
 
 /**
- * Returns configured legal footer links when matching WordPress pages exist.
+ * Returns configured legal footer links when public WordPress pages exist.
  *
  * @return array<int,array{label:string,url:string}>
  */
@@ -1106,7 +1106,7 @@ function solanique_get_footer_legal_links(): array {
 		foreach ( $candidates as $candidate_slug ) {
 			$candidate = get_page_by_path( sanitize_title( (string) $candidate_slug ) );
 
-			if ( $candidate instanceof WP_Post ) {
+			if ( $candidate instanceof WP_Post && 'publish' === $candidate->post_status && '' === $candidate->post_password ) {
 				$page = $candidate;
 				break;
 			}

@@ -1,5 +1,113 @@
 # Solanique
 
+## Student Routing Correction and Terms Preparation
+
+The user approved one student-only email action test, one Spanish form
+submission, and student-workflow launch if checks pass. One action-test request
+was made to the approved test mailbox. Although the builder did not retain a
+success toast, Email Services increased from zero to one sent; Email Analytics
+then reported one sent/delivered and zero failed for the inspected window. This
+is provider evidence, not independent inbox/reply verification. GHL also logged
+platform Axios/option-population errors; do not report a clean platform console.
+
+Added reciprocal AND conditions to the student and Concierge eligibility checks:
+Workflow contact Is not active in the other workflow. Both retain their 24-hour
+post-email wait, DND and preferred-email safeguards. These checks suppress
+ordinary cross-form repeats while the other workflow is active; concurrent
+entries may both be held for manual follow-up. No concurrency/elapsed-24-hour
+test was authorized/performed, so an atomic exactly-once guarantee is not made.
+
+The single approved live student submission was saved with the Spanish
+confirmation. Its actual contact-method value was Correo electrónico, whereas
+the workflow expected Email. No student execution appeared. Paused the student
+workflow rather than treating the thank-you page as email delivery. Updated the
+student-only custom field options to Teléfono / Correo electrónico / WhatsApp,
+then relinked the trigger and immediate eligibility check to Correo electrónico.
+Existing consent, DND, form ID, email content and department notification remain.
+The workflow name no longer includes DRAFT, but its actual status is Draft until
+the separately requested corrected-form retest succeeds. The main four remain
+published. No second form submission, SMS or WhatsApp send was performed.
+
+At the user's request, prepared original bilingual website Terms copy using
+official RECO, FSRA and CRTC references. Ten populated sections replace the
+placeholder fallback, preserve the premium legal layout/editor override and
+use current business contact details. Updated English/Spanish SEO descriptions.
+No lawyer approval, new professional credentials, guarantees, fees, blanket
+liability waiver, compulsory arbitration or exclusive jurisdiction is claimed.
+This is publish-ready preparation, not yet proof of a live Terms page. Review
+notes/sources and 18 passing render checks are outside the theme at
+`output/solanique-finalization-2026-12-12/TERMS_REVIEW.md` and
+`terms-template-test.php`. The existing Privacy Policy remains published.
+
+## Privacy Policy Restoration - Published With User Approval
+
+The user explicitly selected the existing bilingual Solanique policy and asked
+for no public draft/sample wording. In production WordPress page 3, replaced
+only the default WordPress starter body with a non-rendered template-source
+comment. The shared editor-content helper treats comment-only content as empty,
+so the existing bilingual Privacy template now renders its complete policy and
+section index. No new legal wording or compliance claims were written. WordPress
+confirmed Page updated and exposes two revisions for recovery.
+
+Verified the normal logged-out English `/privacy-policy/` and Spanish
+`/privacy-policy/?lang=es` pages in the in-app browser: correct localized title,
+Solanique Group business name, `inquiry@solaniquegroup.com` privacy contact, and
+no visible Draft, Suggested text, placeholder, lorem ipsum or pending-review
+wording. The existing policy date/copy were preserved. This resolves the Privacy
+starter-content issue below, not the separate missing Terms content/route or
+messaging approval gates. It is publication, not legal certification.
+
+The preceding footer public-page guard was also saved successfully in the live
+theme editor and verified after reload. Capital and Spanish student contact
+buttons opened the correct GHL form IDs; Escape restored trigger focus. No form
+was submitted. No full-theme upload, commit, push, campaign or paid activation
+occurred. Production Privacy is a database change; a theme ZIP alone does not
+carry its editor-body correction. Future migrations must preserve that state.
+
+## Current Closeout Pass - Live GHL Access Restored
+
+This entry supersedes the December 4 access blocker, not the older recorded work.
+Sandra's native Chrome profile now loads the Solanique GHL subaccount. The four
+department acknowledgment workflows show Published; the student acknowledgment
+workflow `b72f8653-9af5-48a3-b62d-99fb2e9302af` shows Draft and Saved. No GHL
+configuration, enrollment, publication or sending was performed in this pass.
+
+Verified student trigger: Spanish form `hxcGEXtxmFPRogVvXU72`, Terms and
+Conditions Yes, and `Student ES - Método de contacto` Email. The pre-send branch
+checks email-channel DND, Email preference and an available address. The email
+uses Solanique Group / `concierge@solaniquegroup.com`, the saved Spanish student
+template, then a confirmed 24-hour wait. Re-entry is on. That wait prevents
+same-workflow re-entry while enrolled, but does not prove a shared cooldown with
+the separate Concierge workflow. Native form consent was not found in the
+contact-condition selector; an exploratory blank segment was discarded, not
+saved. Do not claim a persistent consent recheck was added. Form-level internal
+alerts are ON to Concierge, with the native form autoresponder OFF.
+
+Current communication holds: shared sending domain `mg.msgsndr.org`; blank global
+forwarding/BCC/reply overrides; Phone System says configuration/support required;
+WhatsApp shows the $10/month plus usage purchase screen; Facebook/Instagram
+integration search offers Connect. These are not connected just because public
+social links or the WhatsApp Business app work. No DNS, paid activation, OAuth
+grant, reply override, phone provisioning or service-area change was made.
+
+Public checks found a priority legal issue: `/privacy-policy/?lang=es` displays
+English WordPress starter content including Suggested text. Its nonempty editor
+body overrides the bilingual PHP fallback. `/terms-conditions/` returned HTTP
+404 in Chrome; the homepage footer exposes only Privacy. This does not establish
+the status of every Terms alias or database record. Obtain approved legal content
+and confirm the intended route; do not silently hide editor content or publish
+invented terms. Spanish homepage review headings/footer render correctly; the
+live Google iframe loads two reviews but retains provider-owned English controls
+and original review text. No testimonial translation was invented.
+
+Local-only correction: footer legal lookup now ignores unpublished and
+password-protected candidates, continuing through existing aliases. Ten isolated
+PHP regression checks pass, as do PHP 8.3.30 lint and `npm run build`. Build output
+hashes remain unchanged. No redesign, manual dist edit, commit, push, export or
+deployment occurred. See FINALIZATION for actionable versus approval-dependent
+items. The focused dependency graph, diagnostics and regression harness are at
+WordPress-root `output/solanique-finalization-2026-12-12/`, outside the theme.
+
 ## December 4, 2026 - Website/GHL Closeout Audit
 
 The live homepage now shows both genuine Google reviews (Karla Salas and Admin

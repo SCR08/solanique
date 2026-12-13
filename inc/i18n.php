@@ -235,7 +235,7 @@ function sg_spanish_content_map(): array {
 		'Privacy Policy | Solanique Group' => 'Política de Privacidad | Solanique Group',
 		'Terms & Conditions | Solanique Group' => 'Términos y Condiciones | Solanique Group',
 		'Privacy Policy for the Solanique Group website, Inquiry pathways, email links, and approved CRM or partner-system integrations.' => 'Política de Privacidad para el sitio web de Solanique Group, rutas de Inquiry, enlaces de email e integraciones aprobadas con CRM o sistemas de socios.',
-		'Final Terms & Conditions copy has not been supplied. This page is reserved for approved legal terms content.' => 'La versión final de los Términos y Condiciones no ha sido suministrada. Esta página queda reservada para el contenido legal aprobado.',
+		'Terms & Conditions for the Solanique Group website, inquiry channels, service information, and external links.' => 'Términos y Condiciones para el sitio web de Solanique Group, sus canales de consulta, información de servicios y enlaces externos.',
 		'Privacy Policy wording pending client approval.' => 'Redacción de Política de Privacidad pendiente de aprobación del cliente.',
 		'Terms & Conditions wording pending client approval.' => 'Redacción de Términos y Condiciones pendiente de aprobación del cliente.',
 		'Do not publish invented privacy, data collection, tracking, GHL, or partner-intake language. Add the approved legal copy here before production.' => 'No publicar lenguaje inventado de privacidad, recopilación de datos, seguimiento, GHL o intake de socios. Agregar aquí la redacción legal aprobada antes de producción.',

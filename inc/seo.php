@@ -177,7 +177,7 @@ function solanique_get_public_seo_config(): array {
 		'terms_conditions' => array(
 			'title'          => __( 'Terms & Conditions | Solanique Group', 'solanique' ),
 			'document_title' => __( 'Terms & Conditions', 'solanique' ),
-			'description'    => __( 'Final Terms & Conditions copy has not been supplied. This page is reserved for approved legal terms content.', 'solanique' ),
+			'description'    => __( 'Terms & Conditions for the Solanique Group website, inquiry channels, service information, and external links.', 'solanique' ),
 			'path'           => '/terms-conditions/',
 			'slugs'          => array( 'terms-conditions', 'terms-and-conditions', 'terms', 'terms-of-use' ),
 		),

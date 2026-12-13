@@ -1,5 +1,145 @@
 # Solanique Finalization Checklist
 
+## Student Test Finding and Terms Readiness - Latest Status
+
+- [x] Obtain scoped user approval for one student-only email test, one form test,
+  and student inquiry workflow launch if checks pass. No campaign/SMS approval.
+- [x] Save reciprocal student/Concierge workflow-membership AND guards alongside
+  their existing eligibility and 24-hour waits. Concierge remains Published.
+  Ordinary active-workflow repeats are suppressed; simultaneous entries can be
+  held for manual follow-up. Atomic/concurrency behavior was not certified.
+- [x] Request the one approved action-test email; provider metrics changed from
+  zero to one sent/delivered with zero failed. User inbox/reply not inspected.
+- [x] Submit exactly one authorized Spanish student form test, without student
+  personal/sensitive data. GHL saved the row and showed Spanish confirmation.
+- [x] Find the real routing mismatch: submitted Correo electrónico versus the
+  workflow's old Email filter. No execution appeared for that submission.
+- [x] Pause student workflow; update its own custom-field options and both trigger
+  and immediate eligibility checks to Spanish Correo electrónico. Preserve form
+  ID, inquiry consent, email DND, template and Concierge internal alert.
+- [ ] Obtain the requested one corrected-form retest approval, verify execution
+  and delivery, then launch. Current student status is Draft despite its renamed
+  title. Do not claim the initial form test passed end-to-end.
+- [x] Prepare bilingual website Terms with ten full sections, index and editor
+  override; remove sample/pending fallback and stale metadata in both languages.
+- [x] Consult primary RECO, FSRA and CRTC materials. Terms are original website
+  wording, not copied regulator text or certified legal advice. Scope/approval
+  notes are in the dated output folder's TERMS_REVIEW.md.
+- [x] Pass 18 isolated Terms rendering checks, changed-file PHP lint and build
+  with unchanged CSS/JS hashes. No new styles/scripts or manual dist changes.
+- [ ] Create a private WordPress review page/preview and obtain approval of the
+  newly authored Terms before public linking. Existing Privacy remains live.
+
+GHL's builder emitted platform errors during inspection; sending metrics and
+saved submission records were checked independently. No second form submission,
+new campaign, SMS/WhatsApp send, paid service, DNS or OAuth grant occurred.
+
+## Published Privacy Correction - Latest Status
+
+- [x] Obtain explicit user approval to use the existing Solanique bilingual
+  Privacy Policy instead of WordPress starter copy, with no public draft text.
+- [x] Save production WordPress page 3 with only a non-rendered source comment
+  in its editor body; the existing template supplies complete bilingual content.
+  WordPress confirmed Page updated; two revisions are available for recovery.
+- [x] Verify both normal logged-out public language routes: correct heading,
+  Solanique Group, privacy contact `inquiry@solaniquegroup.com`, ten policy
+  sections/index, no Draft/Suggested text/sample/placeholder/pending-review text.
+- [x] Preserve existing policy wording and date. No invented legal claims or
+  legal-compliance certification. This supersedes the Privacy blocker below.
+- [x] Save the footer public-page check in production and verify persisted PHP
+  after editor reload; homepage still renders with the existing legal link.
+- [x] Public Capital/student buttons open their correct GHL forms, and Escape
+  closes/restores focus. No submissions, tests or messages were sent.
+- [ ] Terms remains separate: no supplied approved body or published page was
+  found in the 14-page production list. Do not publish the placeholder template.
+
+Privacy is a live database correction, not a new theme-code change. No full-theme
+upload, commit/push, campaign activation, DNS or paid configuration occurred.
+Older local-only footer and Privacy-pending notes below are historical snapshots.
+
+## Current Closeout Pass - Verified State and Remaining Gates
+
+This current snapshot supersedes the December 4 GHL loading blocker. Historical
+unchecked entries below are dated snapshots, not automatically reopened tasks.
+
+### Verified complete or preserved
+
+- [x] GHL loads in Sandra's Chrome profile in the correct Solanique subaccount.
+- [x] Workflow list shows all four main department acknowledgments Published;
+  student acknowledgment remains Draft/Saved. No publish toggle was changed.
+- [x] Inspect student trigger: Spanish form `hxcGEXtxmFPRogVvXU72`, submission
+  Terms and Conditions Yes, preferred contact method Email.
+- [x] Inspect immediate email eligibility: email DND exclusion, Email preference
+  and an available email address. Sender is Solanique Group / Concierge, with
+  the existing Spanish subject and linked student acknowledgment template.
+- [x] Confirm student post-email wait is 24 hours, re-entry ON. No SMS action
+  appears in this workflow. No contact was enrolled or sent a message.
+- [x] Confirm Spanish student form internal notification ON to
+  `concierge@solaniquegroup.com`; reply-to same department; sender Solanique Group;
+  PDF attachment OFF; native form autoresponder OFF. No duplicate alert added.
+- [x] Recheck public Spanish homepage: localized review labels and corrected
+  closing phrase remain; two Google reviews load. Provider widget controls and
+  original testimonials stay English; no invented translations applied.
+- [x] Fix local footer legal lookup so draft/private/future/pending/trash and
+  password-protected pages cannot beat a public alias. Ten isolated regression
+  cases passed, including canonical precedence, missing pages and Spanish URLs.
+- [x] PHP 8.3.30 changed-file lint and `npm run build` pass. No CSS/JS source or
+  output hash changed; distribution files were generated only by the build.
+- [x] Produce a focused inc-only dependency map: 12 PHP files, 163 nodes,
+  316 exported edges, 12 communities; no missing endpoints or self-loops. Nine
+  repeated call-site edges collapse in export, with raw extraction retained.
+
+### Actionable next, with explicit boundaries
+
+- [ ] Student-only submission and isolated email test: fresh permission requested
+  for the prior test mailbox; not performed. Draft status means action tests
+  would not prove automatic form-triggered delivery. Obtain separate scoped
+  publication approval if end-to-end execution is required.
+- [ ] Resolve shared Concierge/student 24-hour suppression before student launch.
+  Each workflow's enrollment wait alone does not prove a department-wide cap.
+- [ ] Confirm a persistent consent/withdrawal mechanism if an immediate pre-send
+  consent recheck is required. Native submission consent is available at entry,
+  but Terms/consent was not exposed by the inspected contact-condition selector.
+  An incomplete added segment was canceled; no consent history was fabricated.
+- [ ] Review seasonal scheduling/audience implementation after eligibility and
+  sender gates below are resolved. The workflow inventory inspected contains
+  four published inquiry workflows and one student draft, not evidence of any
+  holiday/birthday workflow. Existing approved templates are not active campaigns.
+
+### Approval-dependent or client/provider blocked
+
+- [ ] **Priority: legal content.** Live `/privacy-policy/?lang=es` displays the
+  default English WordPress Suggested text. Nonempty page-editor content wins
+  over the bilingual theme fallback; do not clear it or invent replacement copy
+  without approval. Confirm client/legal-approved Privacy content and language.
+- [ ] `/terms-conditions/` returned HTTP 404 in Chrome; no Terms footer entry was
+  present. Confirm approved Terms wording and actual WordPress page/alias before
+  publishing/linking it. Other aliases and database records were not inspected.
+- [ ] Sender authentication: GHL currently uses `mg.msgsndr.org` shared domain.
+  A dedicated domain/DKIM setup remains an approval/DNS task. Actual delivered
+  headers and department reply delivery are not proven by this settings audit.
+- [ ] Reply handling: global Forwarding, BCC and Reply Address overrides are blank;
+  Forward to assigned user is OFF. Preserve behavior until the reply destination
+  and CRM conversation tracking policy are confirmed. No unapproved user assigned.
+- [ ] SMS: Phone System reports configuration required and directs to support.
+  The Sonetel/WhatsApp Business number is not proof of a GHL SMS sender. Do not
+  purchase, port or provision a number, or activate SMS, without authorization.
+- [ ] WhatsApp CRM: subscription screen still requires $10/month plus agency-wallet
+  usage charges. No subscription purchased or connection completed in this pass.
+- [ ] Facebook/Instagram CRM: integration search shows Connect. Specific Meta
+  assets/permissions need review and action-time approval before OAuth access.
+- [ ] Seasonal audience: documented recurring/channel consent, known language,
+  suppression, birthday/holiday collision and timing rules remain launch gates;
+  do not treat the imported contacts or inquiry consent as campaign permission.
+- [ ] Preserve service-area hold; await Sandra's accurate coverage, corrected
+  phone-only contact records and any outstanding student/legal claim approvals.
+
+No messages, test sends, enrollments, paid activations, DNS/global reply changes,
+OAuth grants or Google service-area edits were made. The legal-link correction
+is local, not committed, exported or deployed. Browser checks were native desktop
+checks, not a new full responsive/Lighthouse certification. Focused graph and
+test artifacts: WordPress-root `output/solanique-finalization-2026-12-12/`.
+
 ## December 4: Closeout Audit - Review Checks Passed; GHL Access Blocked
 
 - [x] Verify the live homepage now automatically displays Karla Salas and Admin
