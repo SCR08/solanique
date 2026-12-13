@@ -852,8 +852,8 @@ function sg_filter_language_attributes( string $output, string $doctype ): strin
 
 	$lang = sg_current_lang();
 
-	if ( preg_match( '/\slang="[^"]*"/', $output ) ) {
-		return preg_replace( '/\slang="[^"]*"/', ' lang="' . esc_attr( $lang ) . '"', $output ) ?: $output;
+	if ( preg_match( '/(^|\s)lang="[^"]*"/', $output ) ) {
+		return preg_replace( '/(^|\s)lang="[^"]*"/', '${1}lang="' . esc_attr( $lang ) . '"', $output ) ?: $output;
 	}
 
 	return trim( $output . ' lang="' . esc_attr( $lang ) . '"' );

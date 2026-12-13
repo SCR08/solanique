@@ -1,5 +1,55 @@
 # Solanique
 
+## Current Non-WhatsApp Closeout
+
+The shared HTML language bug is fixed locally and live: lang at the start of
+WordPress attributes is replaced rather than duplicated. Seven isolated checks
+pass. LSCache was purged; public Spanish pages report es and student pages es-CO.
+
+New homepage PageSpeed Insights results: mobile 93, desktop 99 Performance;
+Accessibility, Best Practices and SEO 100 on both. Mobile LCP 3.2 s / TBT 0 ms /
+CLS 0; desktop LCP 0.9 s / TBT 0 ms / CLS 0. This single homepage lab report is
+not a whole-site or real-user certification:
+https://pagespeed.web.dev/analysis/https-solaniquegroup-com/swa1v0cvxlrgnj78mwd2hd
+
+Eleven Spanish routes passed 44 layout checks at verified Chrome widths 320,
+390, 768 and 1440px. Capital keyboard selection and dialog Escape/focus restore
+also passed without submitting a form. See FINALIZATION.md for exact scope.
+
+GHL business timezone is now the approved America/Toronto. Company phone was
+saved as +16474666314 (masked by the UI on reinspection). Email Analytics shows
+2 sent/delivered and no failures in the test window; inbox and reply confirmation
+remain separate. WhatsApp is explicitly excluded, with no changes or charges.
+
+### Seasonal Audience Fields
+
+Created blank Contact fields under Additional Info, without updating contacts:
+
+| Key | Allowed Values / Purpose |
+| --- | --- |
+| `contact.seasonal_email_permission` | Verified / Withdrawn; blank excluded |
+| `contact.seasonal_sms_permission` | Verified / Withdrawn; blank excluded |
+| `contact.seasonal_message_language` | English / Spanish; blank excluded |
+| `contact.seasonal_preferred_channel` | Email / SMS / Hold; blank/Hold excluded |
+| `contact.seasonal_permission_evidence` | Permission date, source, scope/channel and evidence reference |
+
+These fields are storage preparation, not active automation safeguards. Only
+record Verified when evidence exists; do not assign it to the imported list or
+infer it from inquiry consent. Withdrawal/DND overrides any prior permission.
+Do not add these fields to public forms or collect birthdays without approval.
+Seasonal/birthday sending remains blocked by the eligible audience and sender
+checks, not by WhatsApp. Never publish a contactless Scheduler as a shortcut
+to sending to all contacts. Native workflow timing references:
+https://help.gohighlevel.com/support/solutions/articles/48001239875
+https://help.gohighlevel.com/support/solutions/articles/155000006653
+https://help.gohighlevel.com/support/solutions/articles/155000002670
+
+SMS still requires provider configuration; Facebook/Instagram, LinkedIn and
+TikTok show Connect. A Meta OAuth request is awaiting explicit permission;
+no access was granted. Shared email domain remains mg.msgsndr.org. Do not
+claim dedicated sender authentication, social synchronization or SMS readiness.
+Keep the existing Google service-area hold until Sandra supplies accurate data.
+
 ## Terms Published and Student Inquiry Email Launched
 
 Following explicit user approval, WordPress page 83 is now public at

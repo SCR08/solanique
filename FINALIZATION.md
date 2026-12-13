@@ -1,5 +1,59 @@
 # Solanique Finalization Checklist
 
+## Non-WhatsApp Completion Pass - Latest Status
+
+- [x] Fix the shared language-attribute matcher to handle lang as the first
+  attribute, preserving whitespace and avoiding duplicate lang attributes.
+  Seven isolated PHP checks pass for EN, ES and Spanish-only student routes.
+- [x] Save the same two-line correction through production WordPress, verify
+  it persists after reload, and purge LSCache. Logged-out Spanish Terms now
+  reports html lang es; Spanish student routes retain es-CO.
+- [x] Run a new public homepage PageSpeed Insights audit: mobile Performance
+  93, Accessibility 100, Best Practices 100, SEO 100; desktop Performance 99
+  and the other three categories 100. Mobile LCP 3.2 s, FCP 1.2 s, TBT 0 ms,
+  CLS 0; desktop LCP 0.9 s, FCP 0.3 s, TBT 0 ms, CLS 0. These are single lab
+  runs, not real-user data or scores for every page. Report:
+  https://pagespeed.web.dev/analysis/https-solaniquegroup-com/swa1v0cvxlrgnj78mwd2hd
+- [x] Verify 11 published Spanish routes at actual Chrome widths 320, 390,
+  768 and 1440px: 44 cases, one h1, no horizontal overflow, empty/hash links
+  or broken already-loaded images. An initial IAB resize attempt stayed at
+  1280px and was discarded; it is not evidence of responsive coverage.
+- [x] Check Capital service selection by keyboard: second control becomes
+  aria-current true; correct Capital GHL dialog opens, Escape closes it and
+  restores focus to CAPITAL ACCESS. No new form submission was made.
+- [x] Email Analytics for the inspected test window reports 2 sent, 2
+  delivered, 1 opened, 0 failed/bounced/complained. This is aggregate provider
+  evidence; independent inbox, department alert and reply receipt await user.
+- [x] Save the previously approved America/Toronto business timezone and
+  recheck after reload. Do not change contact-specific timezones or their data.
+- [x] Save approved company phone +16474666314 in GHL Business Profile.
+  The browser masks the saved value; independent post-save value inspection
+  is unavailable. Display-number saving does not establish SMS capability.
+- [x] Add five Contact custom fields in Additional Info, with no defaults and
+  no contact updates: Seasonal Email Permission (Verified/Withdrawn), Seasonal
+  SMS Permission (Verified/Withdrawn), Seasonal Message Language (English/Spanish),
+  Seasonal Preferred Channel (Email/SMS/Hold), Seasonal Permission Evidence.
+  All five rows/keys verified. These are schema only, not active sending guards.
+- [ ] Seasonal launch: obtain actual permission evidence/audience; no inferred
+  language, blanket imported-list consent or enrollment. Existing approved
+  templates remain; holiday/birthday workflows and sending are not completed.
+- [ ] SMS provider setup: Phone System says configuration required/support;
+  agency Phone Integration shows Solanique managed-by Not available and Create
+  sub-account. No purchase, provisioning, porting or SMS activation performed.
+- [ ] Facebook/Instagram: Connect remains; OAuth screen is signed in as
+  Sebastian Cruz and asks for ongoing LeadConnector access. Explicit permission
+  question is pending. LinkedIn/TikTok also show Connect; Google account and
+  Google Business Profile show named connected accounts. No OAuth grant made.
+- [ ] Sending-domain readiness: shared mg.msgsndr.org remains. No dedicated
+  domain/DKIM or DNS change. Global reply/forward overrides remain blank and
+  assigned-user forwarding off; preserve CRM tracking until policy confirmed.
+
+WhatsApp was explicitly excluded and was not opened, purchased or activated.
+Google service-area hold remains; do not invent coverage details. Phone support
+chat did not expose a usable message composer; no support ticket/send claimed.
+Current public lab opportunities are image delivery and cache lifetimes; these
+are optional follow-up optimization, not an invented full-site score guarantee.
+
 ## Approved Terms Publication and Student Retest - Latest Status
 
 - [x] Receive explicit user approval to publish Terms and proceed with the
