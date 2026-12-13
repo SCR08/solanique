@@ -1,5 +1,27 @@
 # Solanique
 
+## Latest Client Confirmations
+
+The client confirmed student acknowledgment inbox receipt and Reply to
+concierge@solaniquegroup.com. The form's internal notification is enabled to
+that same inbox with subject `Solanique Concierge - Programa de Estudiantes Internacionales`;
+Sandra can search that subject in Inbox/Spam. Its actual receipt is unconfirmed.
+
+The company number is currently supplied by Sandra's Canadian mobile carrier,
+not Sonetel. No carrier name, GHL SMS capability or paid setup is confirmed.
+WhatsApp remains excluded. Do not act on older Sonetel setup assumptions.
+
+Client explicitly excludes all contacts from holiday/birthday campaigns. One
+bulk exclusion-tag job for all 811 current contacts now shows Complete in GHL
+Bulk Actions. No global DND, consent or
+inquiry acknowledgments were changed. Future seasonal sends must exclude
+`seasonal-excluded-no-verified-consent` and require independently verified
+permission; the tag is not a platform-wide sending prohibition by itself.
+
+Toronto-only coverage was submitted in Sandra's Google Business Profile by
+removing Canada and selecting Toronto, ON, Canada. Last observed: pending Google
+review. Home address stays hidden. This supersedes the older service-area hold.
+
 ## Current Non-WhatsApp Closeout
 
 Runtime correction committed/pushed as `7d0e17e` and verified live by exact

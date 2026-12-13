@@ -1,5 +1,31 @@
 # Solanique Finalization Checklist
 
+## Client Clarifications - Current Decisions
+
+- [x] Client confirms receipt of the latest student acknowledgment and that
+  Reply targets concierge@solaniquegroup.com. Internal alert receipt is still
+  unknown; rechecked form Notifications: enabled, recipient Concierge, subject
+  Solanique Concierge - Programa de Estudiantes Internacionales, native
+  autoresponder off. No new test or email was sent.
+- [x] Correct the phone-provider assumption: company number +16474666314 is
+  currently with Sandra's Canadian mobile carrier, not Sonetel. Carrier name
+  and supported GHL SMS integration remain unverified. Do not port/provision.
+- [x] Client explicitly excludes all current contacts from seasonal/birthday
+  campaigns because recurring-message permission is unknown. Submitted one
+  bulk Add tags action for all 811 contacts using only
+  seasonal-excluded-no-verified-consent. Consent/DND, inquiry workflows and
+  language values were not overwritten. GHL Bulk Actions now shows Complete
+  for that single 811-contact job; no duplicate bulk action was submitted.
+- [x] Client approved Toronto-only Google coverage. Under Sandra's Google
+  account, removed Canada and submitted Toronto, ON, Canada. Google displayed
+  pending review; do not claim publicly approved yet. Street address remains
+  hidden; no location, hours, phone or WhatsApp settings changed.
+- [ ] Seasonal templates remain saved but inactive. Any future campaign must
+  exclude the seasonal exclusion tag and require verified channel permission,
+  known language and preferred channel. A label is not a native global DND.
+
+These decisions supersede older Sonetel assumptions and the service-area hold.
+
 ## Non-WhatsApp Completion Pass - Latest Status
 
 - [x] Commit/push runtime correction and closeout notes as `7d0e17e`. Rebuild
