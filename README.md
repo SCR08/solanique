@@ -2,6 +2,12 @@
 
 ## Current Non-WhatsApp Closeout
 
+Runtime correction committed/pushed as `7d0e17e` and verified live by exact
+source comparison. The refreshed, integrity-checked theme export is
+`output/solanique-finalization-2026-12-12/solanique-production-current.zip`
+at the WordPress root. Older theme ZIP removed; one remains under output.
+This theme export does not contain the WordPress database or GHL configuration.
+
 The shared HTML language bug is fixed locally and live: lang at the start of
 WordPress attributes is replaced rather than duplicated. Seven isolated checks
 pass. LSCache was purged; public Spanish pages report es and student pages es-CO.

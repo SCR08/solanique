@@ -2,6 +2,12 @@
 
 ## Non-WhatsApp Completion Pass - Latest Status
 
+- [x] Commit/push runtime correction and closeout notes as `7d0e17e`. Rebuild
+  the clean tracked theme export, pass ZIP integrity and excluded-path checks,
+  replace `solanique-production-current.zip`, and remove the older November
+  theme ZIP. Exactly one theme ZIP remains under WordPress-root output.
+- [x] Compare the reloaded production i18n editor value with the exact prepared
+  patch: identical. Estate and Concierge retain 6/6 and 7/7 explorer controls/images.
 - [x] Fix the shared language-attribute matcher to handle lang as the first
   attribute, preserving whitespace and avoiding duplicate lang attributes.
   Seven isolated PHP checks pass for EN, ES and Spanish-only student routes.
